@@ -12,6 +12,7 @@ def parse(jsonfile):
         word = obj["vocab_with_senses"]["word"]
         yield {
             "word": word,
+            "sound": obj["vocab_with_senses"]["sound"],
             "cn": [
                 {"pos": sense["pos"], "definition": sense["definition_cn"]}
                 for sense in obj["vocab_with_senses"]["senses"]
